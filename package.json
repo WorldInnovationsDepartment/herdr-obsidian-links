@@ -1,0 +1,12 @@
+{
+  "name": "herdr-obsidian-links",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Herdr mod: Cmd-click a Markdown path in the terminal and it opens in Obsidian, not your code editor.",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "check": "herdr-app check mod"
+  }
+}
